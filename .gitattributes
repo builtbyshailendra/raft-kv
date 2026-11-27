@@ -1,0 +1,2 @@
+# Porcupine visualisations are generated output; keep them out of the language stats.
+results/*.html linguist-generated
